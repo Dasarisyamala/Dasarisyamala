@@ -32,11 +32,11 @@
 
 ## About Me
 
-- AI and Machine Learning enthusiast building real-world projects
-- Focused on Generative AI, RAG, LangChain, and prompt-driven applications
-- Comfortable working across frontend, backend, databases, and cloud platforms
-- Passionate about creating clean, useful, and user-friendly products
-- Open to roles and internships in software development, AI, and data engineering
+- Computer Science undergraduate at Dhanekula Institute of Engineering & Technology
+- Interested in Artificial Intelligence, Generative AI, and Machine Learning
+- Building AI-powered full-stack web applications with Next.js, React, and Firebase
+- Learning RAG, LangChain, cloud computing, and data engineering fundamentals
+- Strong in Java, Python, C, SQL, and practical problem solving
 
 ---
 
