@@ -128,5 +128,5 @@ Technologies: Java
 ---
 
 <p align="center">
-  Thank you for visiting my profile.
+  Thanks for visiting my profile.
 </p>
