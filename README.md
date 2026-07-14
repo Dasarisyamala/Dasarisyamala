@@ -16,16 +16,13 @@
   <a href="mailto:syamaladasari36@gmail.com">
     <img src="https://img.shields.io/badge/Email-syamaladasari36%40gmail.com-red?style=for-the-badge&logo=gmail" alt="Email" />
   </a>
-  <a href="tel:+918978218079">
-    <img src="https://img.shields.io/badge/Phone-%2B91%2098782%2018079-blue?style=for-the-badge&logo=phone" alt="Phone" />
-  </a>
   <a href="https://github.com/Dasarisyamala">
     <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github" alt="GitHub" />
   </a>
 </p>
 
 <p align="center">
-  Email: <a href="mailto:syamaladasari36@gmail.com">syamaladasari36@gmail.com</a> | Phone: <a href="tel:+918978218079">+91 89782 18079</a>
+  Email: <a href="mailto:syamaladasari36@gmail.com">syamaladasari36@gmail.com</a>
 </p>
 
 ---
